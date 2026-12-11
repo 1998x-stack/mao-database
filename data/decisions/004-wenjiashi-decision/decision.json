@@ -1,0 +1,260 @@
+{
+  "slug": "004-wenjiashi-decision",
+  "id": "D-1927-004",
+  "title": "文家市会议：秋收起义失利后的目标调整",
+  "period": {
+    "start": "1927-09-19",
+    "end": "1927-09-19",
+    "note": "聚焦9月19日前委会议；后来的井冈山实践及理论形成另设节点。"
+  },
+  "graph_refs": [
+    {
+      "id": "location:文家市",
+      "path": "data/cleaned_graph/nodes.jsonl",
+      "line": 1815,
+      "graph_date": "1927年9月11日",
+      "commit": "e3259aee36f5c37890baeea5d8b46c8f28f5951b"
+    },
+    {
+      "id": "event:湘赣边界秋收起义",
+      "path": "data/cleaned_graph/nodes.jsonl",
+      "line": 2249,
+      "graph_date": "1927年8月下旬",
+      "commit": "e3259aee36f5c37890baeea5d8b46c8f28f5951b"
+    }
+  ],
+  "decision_scope": "原定长沙目标受挫后是否改变行动方向的历史决策，不涉及军事行动细节。",
+  "status": "research_draft",
+  "context": {
+    "political": "第一次国共合作破裂，八七会议后中共中央推动武装起义，湖南省委制定长沙起义计划。",
+    "economic": "城乡资源及地方社会组织能力存在差异；缺少同期完整物资和财政清单。",
+    "social": "农民运动遭到镇压，各地社会动员程度不一；参与者和普通居民均承受冲突风险。",
+    "international": "共产国际参与当时中共政策形成；其代表马也尔曾要求继续执行长沙起义计划。"
+  },
+  "information_available": [
+    {
+      "text": "9月起义发生挫折，原定目标未能实现，前委必须重新讨论行动方向。",
+      "source_ids": [
+        "W1",
+        "W2"
+      ]
+    },
+    {
+      "text": "余洒度主张继续原计划；毛泽东主张放弃攻打长沙，卢德铭等支持调整。",
+      "source_ids": [
+        "W1"
+      ]
+    },
+    {
+      "text": "同期上级指示存在继续执行长沙计划的要求；相关9月16、17日信件由后来的学术研究引证。",
+      "source_ids": [
+        "W3"
+      ]
+    }
+  ],
+  "information_unknown": [
+    "未取得9月19日逐字会议记录或投票记录。",
+    "前委对上级指示的具体接收时间及每名参会者的全部理由尚待核查。",
+    "不能把1928年根据地报告或1949年结局视为当时已知信息。"
+  ],
+  "stakeholders": [
+    {
+      "name": "毛泽东",
+      "role": "前委书记、中央特派员",
+      "interest": "主张调整原计划；具体心理动机不可由结果倒推"
+    },
+    {
+      "name": "余洒度",
+      "role": "师长",
+      "interest": "史料记载支持原长沙计划"
+    },
+    {
+      "name": "卢德铭",
+      "role": "总指挥",
+      "interest": "支持调整方向"
+    },
+    {
+      "name": "湖南省委与中共中央",
+      "role": "上级政策制定者",
+      "interest": "维持既定革命方针及组织协调"
+    },
+    {
+      "name": "基层参与者及地方居民",
+      "role": "承担冲突后果的人群",
+      "interest": "人身安全、生计与政治权利；缺乏足够直接材料"
+    }
+  ],
+  "constraints": [
+    "原计划已经受到实际结果挑战",
+    "时间和组织资源有限",
+    "地方信息与上级预期存在落差",
+    "上级授权与现场判断存在冲突",
+    "各选择都可能产生人员损失及民生风险"
+  ],
+  "core_problem": "当原定目标的可行性受到新证据否定时，是否继续承担原计划的成本，还是调整阶段性目标？",
+  "alternatives": [
+    {
+      "id": "A",
+      "description": "继续原定长沙计划",
+      "evidence_type": "documented",
+      "benefits": [
+        "维持原定目标及上级政策一致性"
+      ],
+      "costs": [
+        "已发生的挫折表明可行性存在重大疑问；继续冲突可能增加损失"
+      ],
+      "feasibility": "余洒度支持；学术研究引证同期相关上级指示。",
+      "source_ids": [
+        "W1",
+        "W3"
+      ]
+    },
+    {
+      "id": "B",
+      "description": "放弃原计划并调整方向",
+      "evidence_type": "documented",
+      "benefits": [
+        "避免继续执行已受挫的计划；保留未来选择"
+      ],
+      "costs": [
+        "面临上级政策冲突、资源与地方关系的不确定性"
+      ],
+      "feasibility": "前委实际通过该方向，不能等同于完整的后续理论。",
+      "source_ids": [
+        "W1",
+        "W2"
+      ]
+    },
+    {
+      "id": "C",
+      "description": "暂停行动并要求上级重新审查目标",
+      "evidence_type": "counterfactual",
+      "benefits": [
+        "尝试减少授权冲突"
+      ],
+      "costs": [
+        "通信与时间成本；局势可能继续恶化"
+      ],
+      "feasibility": "分析者重构，未证实有人在会上提出。",
+      "source_ids": []
+    },
+    {
+      "id": "D",
+      "description": "终止相关武装行动并寻求非暴力政治活动空间",
+      "evidence_type": "counterfactual",
+      "benefits": [
+        "可能降低继续冲突的人员风险"
+      ],
+      "costs": [
+        "当时镇压环境下政治活动空间受到严重限制"
+      ],
+      "feasibility": "分析性重构，不能假定当时存在安全退出条件。",
+      "source_ids": []
+    }
+  ],
+  "actual_decision": {
+    "description": "前委接受调整主张，不再坚持原定长沙目标。",
+    "selected": [
+      "B"
+    ],
+    "decision_makers": [
+      "秋收起义前敌委员会",
+      "毛泽东（主持）",
+      "卢德铭等（支持）"
+    ],
+    "documented_reasoning": [
+      {
+        "text": "后来的党史记载强调原计划受挫及现场条件变化是调整的背景，并记录了不同意见。",
+        "source_ids": [
+          "W1",
+          "W2"
+        ]
+      }
+    ]
+  },
+  "outcomes": {
+    "short_term": [
+      {
+        "text": "原计划未再执行；中央后来批评湖南秋收暴动工作并对毛泽东等作出组织处分。",
+        "source_ids": [
+          "W2",
+          "W3"
+        ]
+      }
+    ],
+    "long_term": [
+      {
+        "text": "1928年《井冈山的斗争》已对根据地实践、社会关系与组织问题作系统总结；这是后续认识而非1927年会议预先确定的完整方案。",
+        "source_ids": [
+          "W4"
+        ]
+      }
+    ],
+    "unintended": [
+      "后续发展伴随新的冲突、资源困难和地方居民承受的风险；不能把多年结果归功于一次选择。"
+    ]
+  },
+  "counterfactuals": [
+    {
+      "alternative_id": "C",
+      "mechanism": "由上级复审原计划可行性，减少现场与上级的目标冲突。",
+      "assumptions": [
+        "通信及时",
+        "允许修改原计划",
+        "等待不会造成不可接受的风险"
+      ],
+      "uncertainty": "无完整通信记录，不能确定是否具备这些条件。"
+    }
+  ],
+  "methodology": [
+    {
+      "name": "阶段目标重构",
+      "principle": "将长期目的与当前方案区分；当关键假设被证据否定，重新审查阶段目标。",
+      "boundary": "只用于一般决策分析；调整目标并不自动保证成功，须评估合法性、人员安全及社会代价。"
+    },
+    {
+      "name": "沉没成本识别",
+      "principle": "已投入的资源不能单独成为继续原计划的理由。",
+      "boundary": "历史材料不支持对各方案赋予精确成功概率。"
+    }
+  ],
+  "uncertainties": [
+    "图谱中的文家市地点日期不是会议日期；秋收起义节点日期是较早关联记录。",
+    "主要会议争论依据后来的历史叙述，未见同期逐字稿。",
+    "地方普通居民的直接证据不足。"
+  ],
+  "sources": [
+    {
+      "id": "W1",
+      "title": "秋收起义后文家市会师转兵",
+      "date": "2021-06-16",
+      "type": "retrospective",
+      "url": "https://www.hunan.gov.cn/topic/fdbnlqhxzc/hxcbns/202106/t20210616_19642237.html",
+      "note": "湖南省政府转载历史叙述，含不同主张。"
+    },
+    {
+      "id": "W2",
+      "title": "毛泽东与秋收起义中的关键抉择",
+      "date": "2017-09-14",
+      "type": "retrospective",
+      "url": "https://dangshi.people.com.cn/n1/2017/0914/c85037-29534898.html",
+      "note": "用于核对会议日期与选择。"
+    },
+    {
+      "id": "W3",
+      "title": "地方因应与分途同归：中共湖南暴动的演进研究（1927—1928）",
+      "date": "2023",
+      "type": "research",
+      "url": "https://www.opentimes.cn/html/Abstract/23989.html",
+      "note": "《开放时代》2023年第2期，引用同期信件与组织处分材料；未独立获取信件原件。"
+    },
+    {
+      "id": "W4",
+      "title": "井冈山的斗争",
+      "date": "1928-11-25",
+      "type": "primary_document",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19281125.htm",
+      "note": "会后一年形成的报告，用作后续认识材料，非会议当时的信息。"
+    }
+  ]
+}

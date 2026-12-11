@@ -1,0 +1,42 @@
+[
+  {
+    "id": "G1",
+    "title": "古田会议：制定党和红军建设的纲领性文献",
+    "date": "2021-04-25",
+    "type": "retrospective",
+    "url": "https://dangshi.people.com.cn/n1/2021/0425/c436975-32087111.html",
+    "note": "会议背景及九月来信形成过程。"
+  },
+  {
+    "id": "G2",
+    "title": "古田：确立党对军队的绝对领导",
+    "date": "2021-04-02",
+    "type": "retrospective",
+    "url": "https://dangshi.people.com.cn/n1/2021/0402/c436975-32067945.html",
+    "note": "复职及会议经过。"
+  },
+  {
+    "id": "G3",
+    "title": "95年前的今天，这封中央指示信从上海发出",
+    "date": "2024-09-28",
+    "type": "retrospective",
+    "url": "https://www.ccphistory.org.cn/shds/shhm/content/0a35128d-9782-48b3-82ff-0343e26a340f.html",
+    "note": "中央来信及传播史。"
+  },
+  {
+    "id": "G4",
+    "title": "重温古田会议决议",
+    "date": "1929-12",
+    "type": "primary_document",
+    "url": "https://www.81.mil.cn/2019gthy90zn/2019-12/25/content_9703658.htm",
+    "note": "包含原文摘录及2019年解读；仅原文部分属于同期文献，版本须对勘。"
+  },
+  {
+    "id": "G5",
+    "title": "十种不同版本的古田会议决议",
+    "date": "2023-10-09",
+    "type": "retrospective",
+    "url": "https://cpc.people.com.cn/n1/2023/1009/c443712-40091238.html",
+    "note": "用于识别文献版本差异。"
+  }
+]

@@ -1,6 +1,6 @@
-# 决策数据库 v0.1
+# 决策数据库 v0.1.1
 
-首批三个研究初稿。入口：[静态页面](../../docs/decisions/index.html) · [索引](index.json) · [Schema](schema.json) · [研究规范](../../methodology/decision-analysis.md)。
+现有六个研究初稿（两批）。入口：[静态页面](../../docs/decisions/index.html) · [索引](index.json) · [Schema](schema.json) · [研究规范](../../methodology/decision-analysis.md)。
 
 每个节点包含 decision.json（结构化事实、备选、来源）、analysis.md（研究稿）、sources.json（来源镜像）。新增案例须同步更新索引及静态页面。节点以固定 commit 锚定，避免行号随图谱更新漂移。未进行全量边检索，现阶段不代表完整史料校勘。JSON Schema 采用 Draft 2020-12。
 

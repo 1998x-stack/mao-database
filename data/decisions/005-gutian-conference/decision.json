@@ -1,0 +1,292 @@
+{
+  "slug": "005-gutian-conference",
+  "id": "D-1929-005",
+  "title": "古田会议：组织内部争论与治理规则",
+  "period": {
+    "start": "1929-12-28",
+    "end": "1929-12-29",
+    "note": "前置节点包括1929年红四军七大、9月28日中央来信及11月复职；图谱另有九大日期异常。"
+  },
+  "graph_refs": [
+    {
+      "id": "document:九月来信",
+      "path": "data/cleaned_graph/nodes.jsonl",
+      "line": 2508,
+      "graph_date": "1929年9月28日",
+      "commit": "e3259aee36f5c37890baeea5d8b46c8f28f5951b"
+    },
+    {
+      "id": "document:古田会议决议",
+      "path": "data/cleaned_graph/nodes.jsonl",
+      "line": 5124,
+      "graph_date": "1930年1月下旬",
+      "commit": "e3259aee36f5c37890baeea5d8b46c8f28f5951b"
+    },
+    {
+      "id": "document:红四军第九次党代会八个决议案",
+      "path": "data/cleaned_graph/nodes.jsonl",
+      "line": 5408,
+      "graph_date": "1929年12月中旬",
+      "commit": "e3259aee36f5c37890baeea5d8b46c8f28f5951b"
+    },
+    {
+      "id": "event:中共红四军第九次代表大会",
+      "path": "data/cleaned_graph/nodes.jsonl",
+      "line": 1122,
+      "graph_date": "1929年11月28日",
+      "commit": "e3259aee36f5c37890baeea5d8b46c8f28f5951b"
+    }
+  ],
+  "decision_scope": "红四军党内治理、职责分工及政治组织原则的历史制度决定，不把它转化为武装组织操作指南。",
+  "status": "research_draft",
+  "context": {
+    "political": "1928年会师组建红四军后，1929年领导层围绕党与军队关系、领导方式及组织原则发生分歧。",
+    "economic": "组织活动处于资源有限的农村革命环境；同期完整财政、供给记录未核实。",
+    "social": "人员来源和经验不同，组织内部纪律、官兵关系及军民关系均成为议题。",
+    "international": "中共中央与共产国际相关组织理念构成背景；本节点不推定后者直接决定会议条款。"
+  },
+  "information_available": [
+    {
+      "text": "1929年红四军七大未能充分解决领导层争论，毛泽东一度不再担任前委书记。",
+      "source_ids": [
+        "G1",
+        "G2"
+      ]
+    },
+    {
+      "text": "陈毅向中央汇报，9月28日形成中央指示信，支持毛泽东仍任前委书记并要求维护朱德、毛泽东的领导。",
+      "source_ids": [
+        "G1",
+        "G3"
+      ]
+    },
+    {
+      "text": "陈毅传达来信后，毛泽东于11月回到红四军前委工作。",
+      "source_ids": [
+        "G2"
+      ]
+    },
+    {
+      "text": "12月会议通过八项决议；后来收入《毛泽东选集》的《关于纠正党内的错误思想》是其中第一部分。",
+      "source_ids": [
+        "G1",
+        "G4"
+      ]
+    }
+  ],
+  "information_unknown": [
+    "尚未取得七大、八大及九大全部原始会议记录和代表意见。",
+    "无法仅凭后来的定稿确定每一条款的具体提议者及讨论过程。",
+    "古田决议有多个历史版本，需校勘；不能把后期修订文字当作1929年原文。"
+  ],
+  "stakeholders": [
+    {
+      "name": "毛泽东",
+      "role": "前委书记、决议起草者",
+      "interest": "强调党组织领导及政治工作"
+    },
+    {
+      "name": "朱德",
+      "role": "军长",
+      "interest": "参与领导分工与组织争论；其具体意见需逐项依据原件"
+    },
+    {
+      "name": "陈毅",
+      "role": "汇报者与协调者",
+      "interest": "向中央报告争论、传达指示并参与会议"
+    },
+    {
+      "name": "周恩来及中共中央",
+      "role": "上级组织",
+      "interest": "审定指示、明确组织治理方针"
+    },
+    {
+      "name": "基层成员及地方居民",
+      "role": "制度实际影响对象",
+      "interest": "参与、纪律、公平待遇与人身安全"
+    }
+  ],
+  "constraints": [
+    "职责和权威边界存在争议",
+    "前期会议未充分形成共识",
+    "中央与地方的信息传递有时滞",
+    "制度实施依赖实际执行、监督及反馈",
+    "相关历史文献存在版本差异"
+  ],
+  "core_problem": "内部领导争论究竟是个人冲突，还是需要明确共同目标、职责边界及决策规则的治理问题？",
+  "alternatives": [
+    {
+      "id": "A",
+      "description": "延续七大后尚未解决的组织安排",
+      "evidence_type": "documented",
+      "benefits": [
+        "不立即重构既有权责"
+      ],
+      "costs": [
+        "争论和协调问题可能继续"
+      ],
+      "feasibility": "历史前置状态，并不意味着九大有人正式主张保持。",
+      "source_ids": [
+        "G1",
+        "G2"
+      ]
+    },
+    {
+      "id": "B",
+      "description": "依据中央来信重建组织规则并明确领导关系",
+      "evidence_type": "documented",
+      "benefits": [
+        "使职责和组织目标更明确"
+      ],
+      "costs": [
+        "权力集中也可能带来异议受限的风险"
+      ],
+      "feasibility": "九大实际方向；毛泽东起草决议，代表大会通过。",
+      "source_ids": [
+        "G1",
+        "G3",
+        "G4"
+      ]
+    },
+    {
+      "id": "C",
+      "description": "仅协调领导者之间的人事关系，不形成正式规则",
+      "evidence_type": "counterfactual",
+      "benefits": [
+        "短期协调成本较低"
+      ],
+      "costs": [
+        "个人关系变化后争论可能再现"
+      ],
+      "feasibility": "分析重构，未核实为正式提案。",
+      "source_ids": []
+    },
+    {
+      "id": "D",
+      "description": "建立更明确的独立申诉、审查与责任追踪机制",
+      "evidence_type": "counterfactual",
+      "benefits": [
+        "使权责冲突和不当行为可被复查"
+      ],
+      "costs": [
+        "需要资源、程序及实际独立性"
+      ],
+      "feasibility": "现代治理分析的对照项，不声称当时已有完整设计。",
+      "source_ids": []
+    }
+  ],
+  "actual_decision": {
+    "description": "红四军九大根据中央指示信通过八项决议，明确党组织领导、思想政治教育及相关组织原则。",
+    "selected": [
+      "B"
+    ],
+    "decision_makers": [
+      "红四军第九次党代表大会",
+      "毛泽东（主持起草）",
+      "朱德、陈毅等"
+    ],
+    "documented_reasoning": [
+      {
+        "text": "决议将组织中存在的不同观念与组织任务、教育和纪律等制度问题联系起来。",
+        "source_ids": [
+          "G4"
+        ]
+      },
+      {
+        "text": "中央来信经陈毅起草、周恩来审定，对此前争论提供上级意见。",
+        "source_ids": [
+          "G1",
+          "G3"
+        ]
+      }
+    ]
+  },
+  "outcomes": {
+    "short_term": [
+      {
+        "text": "会议形成正式决议，重新明确红四军党内领导与组织建设方针。",
+        "source_ids": [
+          "G1",
+          "G2"
+        ]
+      }
+    ],
+    "long_term": [
+      {
+        "text": "该决议在中共军队建设制度史中具有持续影响；其第一部分后来修订收入毛选。",
+        "source_ids": [
+          "G4",
+          "G5"
+        ]
+      }
+    ],
+    "unintended": [
+      "制度集中与异议保护之间的长期张力需结合后续案例考察；会议文件不等于实际执行效果。"
+    ]
+  },
+  "counterfactuals": [
+    {
+      "alternative_id": "C",
+      "mechanism": "用人事协调替代制度安排。",
+      "assumptions": [
+        "争论主要源于个人关系",
+        "协调效果可以持续"
+      ],
+      "uncertainty": "若根因在权责和目标冲突，单纯协调可能无法消除复发；无直接反事实证据。"
+    }
+  ],
+  "methodology": [
+    {
+      "name": "组织问题制度化",
+      "principle": "在一般组织治理中区分个人争执与规则缺失，明确责任、目标和申诉边界。",
+      "boundary": "不能把权力集中等同于有效治理；必须检验独立反馈、权利保障及真实执行。"
+    }
+  ],
+  "uncertainties": [
+    "图谱九大节点标记1929年11月28日，与党史所载12月28—29日冲突；仅保留原记录作待纠错线索。",
+    "图谱古田会议决议日期可能指后续传播而非通过日期。",
+    "未逐版校勘八项决议及九月来信原件。"
+  ],
+  "sources": [
+    {
+      "id": "G1",
+      "title": "古田会议：制定党和红军建设的纲领性文献",
+      "date": "2021-04-25",
+      "type": "retrospective",
+      "url": "https://dangshi.people.com.cn/n1/2021/0425/c436975-32087111.html",
+      "note": "会议背景及九月来信形成过程。"
+    },
+    {
+      "id": "G2",
+      "title": "古田：确立党对军队的绝对领导",
+      "date": "2021-04-02",
+      "type": "retrospective",
+      "url": "https://dangshi.people.com.cn/n1/2021/0402/c436975-32067945.html",
+      "note": "复职及会议经过。"
+    },
+    {
+      "id": "G3",
+      "title": "95年前的今天，这封中央指示信从上海发出",
+      "date": "2024-09-28",
+      "type": "retrospective",
+      "url": "https://www.ccphistory.org.cn/shds/shhm/content/0a35128d-9782-48b3-82ff-0343e26a340f.html",
+      "note": "中央来信及传播史。"
+    },
+    {
+      "id": "G4",
+      "title": "重温古田会议决议",
+      "date": "1929-12",
+      "type": "primary_document",
+      "url": "https://www.81.mil.cn/2019gthy90zn/2019-12/25/content_9703658.htm",
+      "note": "包含原文摘录及2019年解读；仅原文部分属于同期文献，版本须对勘。"
+    },
+    {
+      "id": "G5",
+      "title": "十种不同版本的古田会议决议",
+      "date": "2023-10-09",
+      "type": "retrospective",
+      "url": "https://cpc.people.com.cn/n1/2023/1009/c443712-40091238.html",
+      "note": "用于识别文献版本差异。"
+    }
+  ]
+}

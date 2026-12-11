@@ -47,6 +47,53 @@
         "多层级纠错"
       ],
       "path": "003-zhengzhou-conference/decision.json"
+    },
+    {
+      "id": "D-1927-004",
+      "slug": "004-wenjiashi-decision",
+      "title": "文家市会议：秋收起义失利后的目标调整",
+      "period": {
+        "start": "1927-09-19",
+        "end": "1927-09-19",
+        "note": "聚焦9月19日前委会议；后来的井冈山实践及理论形成另设节点。"
+      },
+      "status": "research_draft",
+      "tags": [
+        "阶段目标重构",
+        "沉没成本识别"
+      ],
+      "path": "004-wenjiashi-decision/decision.json"
+    },
+    {
+      "id": "D-1929-005",
+      "slug": "005-gutian-conference",
+      "title": "古田会议：组织内部争论与治理规则",
+      "period": {
+        "start": "1929-12-28",
+        "end": "1929-12-29",
+        "note": "前置节点包括1929年红四军七大、9月28日中央来信及11月复职；图谱另有九大日期异常。"
+      },
+      "status": "research_draft",
+      "tags": [
+        "组织问题制度化"
+      ],
+      "path": "005-gutian-conference/decision.json"
+    },
+    {
+      "id": "D-1935-006",
+      "slug": "006-zunyi-conference",
+      "title": "遵义会议：危机复盘与决策权调整",
+      "period": {
+        "start": "1935-01-15",
+        "end": "1935-01-17",
+        "note": "2月扎西系列会议通过书面决议并调整常委分工；不能与1月决定合并。"
+      },
+      "status": "research_draft",
+      "tags": [
+        "责任结构纠错",
+        "决策与执行时点分离"
+      ],
+      "path": "006-zunyi-conference/decision.json"
     }
   ]
 }

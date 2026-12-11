@@ -1,0 +1,34 @@
+[
+  {
+    "id": "W1",
+    "title": "秋收起义后文家市会师转兵",
+    "date": "2021-06-16",
+    "type": "retrospective",
+    "url": "https://www.hunan.gov.cn/topic/fdbnlqhxzc/hxcbns/202106/t20210616_19642237.html",
+    "note": "湖南省政府转载历史叙述，含不同主张。"
+  },
+  {
+    "id": "W2",
+    "title": "毛泽东与秋收起义中的关键抉择",
+    "date": "2017-09-14",
+    "type": "retrospective",
+    "url": "https://dangshi.people.com.cn/n1/2017/0914/c85037-29534898.html",
+    "note": "用于核对会议日期与选择。"
+  },
+  {
+    "id": "W3",
+    "title": "地方因应与分途同归：中共湖南暴动的演进研究（1927—1928）",
+    "date": "2023",
+    "type": "research",
+    "url": "https://www.opentimes.cn/html/Abstract/23989.html",
+    "note": "《开放时代》2023年第2期，引用同期信件与组织处分材料；未独立获取信件原件。"
+  },
+  {
+    "id": "W4",
+    "title": "井冈山的斗争",
+    "date": "1928-11-25",
+    "type": "primary_document",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19281125.htm",
+    "note": "会后一年形成的报告，用作后续认识材料，非会议当时的信息。"
+  }
+]
