@@ -23,8 +23,12 @@ def parse_chronology(epub_path: str) -> List[Dict[str, Any]]:
     all_entries: List[Dict[str, Any]] = []
     prev_resolved = None
     global_seq = 0
+    previous_file_year = None
 
     for cf in snapshot.chron_groups:
+        if cf.year != previous_file_year:
+            prev_resolved = None
+        previous_file_year = cf.year
         raw_entries = parse_html_file(
             cf.html_content, cf.year, cf.year_title,
             cf.source_files[0], cf.volume,
@@ -39,7 +43,7 @@ def parse_chronology(epub_path: str) -> List[Dict[str, Any]]:
             global_seq += 1
             entry = {
                 "id": f"{cf.year}-{_slug(raw.date_raw)}-{global_seq:05d}",
-                "year": cf.year,
+                "year": resolved.get("year", cf.year),
                 "year_title": cf.year_title,
                 "date_raw": raw.date_raw,
                 "date_display": resolved.get("date_display", f"{cf.year}年"),

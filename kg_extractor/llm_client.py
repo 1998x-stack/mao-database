@@ -10,6 +10,8 @@ from config import (
     SYSTEM_PROMPT, USER_PROMPT_TEMPLATE,
 )
 
+from validation import ExtractionError, validate_result
+
 _sync_client = None
 _async_client = None
 
@@ -46,6 +48,7 @@ async def extract_knowledge_graph_async(
     )
 
     async with semaphore:
+        last_error = None
         for attempt in range(MAX_RETRIES + 1):
             try:
                 client = _get_async_client()
@@ -60,35 +63,16 @@ async def extract_knowledge_graph_async(
                     max_tokens=4096,
                     timeout=60,
                 )
-
-                result_text = response.choices[0].message.content
-                result = json.loads(result_text)
-
-                if "nodes" not in result or "edges" not in result:
-                    return {"nodes": [], "edges": []}
-                return result
-
-            except RateLimitError:
-                wait = RETRY_DELAY * (2 ** attempt)
-                print(f"  rate limited, waiting {wait}s...")
-                if attempt < MAX_RETRIES:
-                    await asyncio.sleep(wait)
-
-            except json.JSONDecodeError:
-                if attempt == 0:
-                    await asyncio.sleep(0.5)
-                    continue
-
-            except APIStatusError as e:
-                if e.status_code >= 500 and attempt < MAX_RETRIES:
-                    await asyncio.sleep(RETRY_DELAY * (attempt + 1))
-                    continue
-                raise
-
-            except Exception as e:
-                if attempt < MAX_RETRIES:
-                    await asyncio.sleep(RETRY_DELAY * (attempt + 1))
-                else:
-                    raise
-
-    return {"nodes": [], "edges": []}
+                choice = response.choices[0]
+                if choice.finish_reason != "stop" or not choice.message.content:
+                    raise ExtractionError("Incomplete model response")
+                return validate_result(json.loads(choice.message.content))
+            except APIStatusError as exc:
+                if exc.status_code != 429 and exc.status_code < 500:
+                    raise ExtractionError(f"Non-retryable API status {exc.status_code}") from exc
+                last_error = exc
+            except Exception as exc:
+                last_error = exc
+            if attempt < MAX_RETRIES:
+                await asyncio.sleep(RETRY_DELAY * (2 ** attempt))
+        raise ExtractionError("Extraction retries exhausted") from last_error

@@ -141,7 +141,7 @@ def read_epub_structure(epub_path: str) -> EPUBSnapshot:
         ))
 
     z.close()
-    chron_groups.sort(key=lambda c: c.year)
+    chron_groups.sort(key=lambda c: (c.year, c.volume, c.source_files[0]))
     return EPUBSnapshot(
         epub_path=epub_path,
         meta_files=sorted(set(meta_files)),
