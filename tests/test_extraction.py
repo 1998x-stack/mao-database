@@ -21,9 +21,9 @@ with patch.dict(sys.modules, {"openai": sdk}):
     spec = importlib.util.spec_from_file_location("_mao_pipeline_test", ROOT / "kg_extractor" / "kg_extractor.py")
     pipeline = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(pipeline)
+    from validation import ExtractionError, validate_result
+    from graph_store import GraphStore
 sys.path.pop(0)
-from validation import ExtractionError, validate_result
-from graph_store import GraphStore
 
 
 def response(content, finish="stop"):
