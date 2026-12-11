@@ -20,6 +20,7 @@ from typing import List, Set, Dict
 from config import INPUT_JSONL, NODES_FILE, EDGES_FILE, CHECKPOINT_FILE, CONCURRENCY
 from llm_client import extract_knowledge_graph_async
 from graph_store import GraphStore
+from validation import ExtractionError, validate_result
 
 
 _store: GraphStore = None
@@ -85,7 +86,7 @@ async def process_one(entry: dict, store: GraphStore, semaphore: asyncio.Semapho
     if len(content) < 10:
         return
 
-    result = await extract_knowledge_graph_async(date_display, content, semaphore)
+    result = validate_result(await extract_knowledge_graph_async(date_display, content, semaphore))
     nodes = result.get("nodes", [])
     edges = result.get("edges", [])
 
@@ -108,6 +109,7 @@ async def process_entries_async(
         "new_nodes": 0, "new_edges": 0,
         "entries_with_relations": 0,
         "skipped": 0, "skipped_short": 0, "processed": 0,
+        "failed": 0, "failed_ids": [],
     }
 
     pending = []
@@ -140,7 +142,13 @@ async def process_entries_async(
 async def _drain_batch(pending, processed_ids, store, stats, total):
     while pending:
         eid, i, task = pending.pop(0)
-        await task
+        try:
+            await task
+        except ExtractionError:
+            stats["failed"] += 1
+            stats["failed_ids"].append(eid)
+            print(f"  Extraction failed: {eid}; will retry on restart", file=sys.stderr)
+            continue
         processed_ids.add(eid)
         stats["processed"] += 1
 
@@ -182,6 +190,11 @@ async def main_async(args):
     print(f"  Total edges: {store.edge_count()}")
     print(f"  New nodes this run: {stats['new_nodes']}")
     print(f"  New edges this run: {stats['new_edges']}")
+    print(f"  Failed (retryable on restart): {stats['failed']}")
+    if stats['failed']:
+        print("Failed entry IDs: " + ", ".join(stats['failed_ids']), file=sys.stderr)
+        return 1
+    return 0
 
 
 def main():
@@ -195,7 +208,7 @@ def main():
         sys.exit(1)
 
     signal.signal(signal.SIGINT, _handle_interrupt)
-    asyncio.run(main_async(args))
+    sys.exit(asyncio.run(main_async(args)))
 
 
 if __name__ == "__main__":

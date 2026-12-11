@@ -14,6 +14,12 @@
 
 ---
 
+## Version
+
+**v1.1.0** — data quality fixes. See [CHANGELOG.md](CHANGELOG.md) for migration notes and limitations.
+
+Run offline regressions: `python -m unittest discover -s tests -v`.
+
 ## Overview
 
 A two-stage pipeline that transforms the 9-volume, 1893—1976 biographical chronology of Mao Zedong into structured, queryable data:
@@ -86,7 +92,7 @@ python kg_extractor.py                    # full dataset
 python kg_extractor.py --limit 100        # test with 100 entries
 ```
 
-The extractor resumes from the last checkpoint on restart — no duplicated API calls.
+The extractor resumes from the last checkpoint on restart. Failed extractions remain pending and cause a nonzero exit status; valid empty results are checkpointed. Reprocessing may repeat API calls after an interruption. Use a fresh checkpoint when reparsing with v1.1.0 (see CHANGELOG).
 
 ## Data Schema
 

@@ -59,11 +59,11 @@ def parse_html_file(html_content: str, year: int, year_title: str,
             flush()
             current_date = bold.get_text(strip=True)
             bold.extract()
-            current_parts = [para.get_text(separator='', strip=False)]
+            current_parts = [str(para)]
         elif current_date:
             text = para.get_text(separator='', strip=False).strip()
             if text:
-                current_parts.append(text)
+                current_parts.append(str(para))
 
     flush()
     return entries
