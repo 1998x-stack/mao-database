@@ -1,0 +1,277 @@
+{
+  "slug": "002-chengdu-conference",
+  "id": "D-1958-002",
+  "title": "成都会议与反冒进争论",
+  "period": {
+    "start": "1958-03-08",
+    "end": "1958-03-26",
+    "note": "人民网大事记记3月8日开始，图谱及部分研究记3月9日；3月9日讲话有文本。"
+  },
+  "graph_refs": [
+    {
+      "id": "event:成都会议",
+      "path": "data/cleaned_graph/nodes.jsonl",
+      "line": 87,
+      "graph_date": "1958-03-09",
+      "commit": "761f0325d04093edeb610e3442fe90bea9a411d8"
+    }
+  ],
+  "decision_scope": "加速建设、批评反冒进与计划调整；并非后来所有大跃进政策均在此会议决定。",
+  "status": "research_draft",
+  "context": {
+    "political": "社会主义改造基本完成，中央内部对建设节奏有分歧。",
+    "economic": "一五计划推动工业化；1956年建设扩张出现资源紧张，1957年采取压缩调整。",
+    "social": "群众动员成为加快建设的重要政策手段。",
+    "international": "工业化与国际竞争构成政策背景；具体影响需要更多同期档案。"
+  },
+  "information_available": [
+    {
+      "text": "1956年6月中央提出兼顾反保守和反冒进、在综合平衡中稳步发展的方针。",
+      "source_ids": [
+        "C1"
+      ]
+    },
+    {
+      "text": "成都会议讨论1958年计划预算、地方工业与农业合作社合并等文件。",
+      "source_ids": [
+        "C2"
+      ]
+    },
+    {
+      "text": "毛泽东在会议中批评反冒进，周恩来此前的经济政策主张受到压力。",
+      "source_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "information_unknown": [
+    "缺少各行业完整的同期产能、能源与运输数据。",
+    "无法在1958年3月准确预知1959—1961年困难的严重程度。",
+    "未取得全部会议记录、逐次表决及各省报告。"
+  ],
+  "stakeholders": [
+    {
+      "name": "毛泽东",
+      "role": "中共中央主席",
+      "interest": "加快建设、发挥动员和组织潜力"
+    },
+    {
+      "name": "周恩来",
+      "role": "国务院总理",
+      "interest": "经济计划的可执行性与行政协调"
+    },
+    {
+      "name": "陈云",
+      "role": "中央副主席、国务院副总理",
+      "interest": "财政、信贷及物资平衡"
+    },
+    {
+      "name": "刘少奇",
+      "role": "中央副主席",
+      "interest": "参与中央经济政策协调"
+    },
+    {
+      "name": "地方党委负责人",
+      "role": "地方组织与政策执行",
+      "interest": "完成计划、调动地方资源"
+    }
+  ],
+  "constraints": [
+    "资本设备、技术、原材料、运输及能源约束",
+    "农业与工业竞争有限资源",
+    "目标考核可能影响信息真实性",
+    "高层政策分歧的表达受到政治环境影响"
+  ],
+  "core_problem": "经济增长目标应如何与真实生产能力、资源平衡及制度变革可能性相匹配？",
+  "alternatives": [
+    {
+      "id": "A",
+      "description": "延续综合平衡方针",
+      "evidence_type": "documented",
+      "benefits": [
+        "减少资源错配",
+        "利用已存在的计划调整经验"
+      ],
+      "costs": [
+        "短期增速可能较低"
+      ],
+      "feasibility": "1956—1957年已实施相关方针。",
+      "source_ids": [
+        "C1"
+      ]
+    },
+    {
+      "id": "B",
+      "description": "综合平衡下选择重点行业加速",
+      "evidence_type": "counterfactual",
+      "benefits": [
+        "集中有限资源"
+      ],
+      "costs": [
+        "非重点部门可能形成瓶颈"
+      ],
+      "feasibility": "研究者重构；依赖可靠行业数据。",
+      "source_ids": []
+    },
+    {
+      "id": "C",
+      "description": "先小规模试点再推广",
+      "evidence_type": "counterfactual",
+      "benefits": [
+        "缩小失败范围并测量真实产出"
+      ],
+      "costs": [
+        "扩大速度较慢"
+      ],
+      "feasibility": "研究者重构，未核实会议有正式提案。",
+      "source_ids": []
+    },
+    {
+      "id": "D",
+      "description": "全面推动加速建设与群众动员",
+      "evidence_type": "documented",
+      "benefits": [
+        "短期集中资源与动员"
+      ],
+      "costs": [
+        "高指标、资源失衡与信息失真风险"
+      ],
+      "feasibility": "会议推动该方向，后续政策另有决策节点。",
+      "source_ids": [
+        "C2",
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "actual_decision": {
+    "description": "继续批评反冒进，推动加速建设、地方工业及计划预算调整。",
+    "selected": [
+      "D"
+    ],
+    "decision_makers": [
+      "中共中央工作会议",
+      "毛泽东（主要讲话者）"
+    ],
+    "documented_reasoning": [
+      {
+        "text": "会议讲话强调反教条主义与建设积极性，并对反冒进提出批评。",
+        "source_ids": [
+          "C3",
+          "C4"
+        ]
+      }
+    ]
+  },
+  "outcomes": {
+    "short_term": [
+      {
+        "text": "1958年进一步推进总路线、大跃进及人民公社化，涉及随后多次会议。",
+        "source_ids": [
+          "C2",
+          "R"
+        ]
+      }
+    ],
+    "long_term": [
+      {
+        "text": "大跃进时期发生严重经济失衡与饥荒；1981年决议指出毛泽东负主要责任，也涉及中央和地方其他领导。",
+        "source_ids": [
+          "R",
+          "F"
+        ]
+      }
+    ],
+    "unintended": [
+      "高指标和不真实的产量报告可能放大征购与资源调度偏差；不可把全部后果归于一次会议。"
+    ]
+  },
+  "counterfactuals": [
+    {
+      "alternative_id": "A",
+      "mechanism": "保留建设规模与物资、财政约束之间的校验。",
+      "assumptions": [
+        "能维持原有政策执行",
+        "统计相对可靠"
+      ],
+      "uncertainty": "无法量化未发生历史的增速或损失。"
+    },
+    {
+      "alternative_id": "C",
+      "mechanism": "按实际产出、成本与民生风险决定试点是否扩大。",
+      "assumptions": [
+        "试点不因政治压力变形",
+        "可终止失败试点"
+      ],
+      "uncertainty": "未核实当时正式提出该方案。"
+    }
+  ],
+  "methodology": [
+    {
+      "name": "软硬约束分类",
+      "principle": "区分组织效率潜力与短期物理、技术和资源边界。",
+      "boundary": "必须以实际产出、独立数据和民生指标检验目标。"
+    },
+    {
+      "name": "信息反馈审查",
+      "principle": "目标制定者不应只依靠受目标考核者提供的数据。",
+      "boundary": "模型是分析假说，需用具体地区数据验证。"
+    }
+  ],
+  "uncertainties": [
+    "会议开始日期有3月8日和9日的不同记载。",
+    "网络讲话版本需与正式文集核对。",
+    "未做全量关系检索或因果效应量化。"
+  ],
+  "sources": [
+    {
+      "id": "C1",
+      "title": "1956年经济建设上的反冒进",
+      "date": "2006",
+      "type": "retrospective",
+      "url": "https://cpc.people.com.cn/GB/64156/64157/4512229.html",
+      "note": "既有替代政策依据；网页具体发布日期待复核。"
+    },
+    {
+      "id": "C2",
+      "title": "中国共产党大事记·1958年",
+      "date": "1958",
+      "type": "retrospective",
+      "url": "https://cpc.people.com.cn/GB/64162/64164/4416039.html",
+      "note": "主题年份1958；后期编纂资料。"
+    },
+    {
+      "id": "C3",
+      "title": "在成都会议上的讲话（一）",
+      "date": "1958-03-09",
+      "type": "primary_document",
+      "url": "https://www.marxists.org/chinese/maozedong/1968/4-012.htm",
+      "note": "网络转录版本，需对勘正式文集。"
+    },
+    {
+      "id": "C4",
+      "title": "“大跃进”前周恩来的三次检讨",
+      "date": "2020-02-14",
+      "type": "retrospective",
+      "url": "https://zhouenlai.people.com.cn/n1/2020/0214/c409117-31587219.html",
+      "note": "研究会议争论与日期差异。"
+    },
+    {
+      "id": "R",
+      "title": "关于建国以来党的若干历史问题的决议",
+      "date": "1981-06-27",
+      "type": "retrospective",
+      "url": "https://www.12371.cn/2021/11/09/ARTI1636454249781129.shtml",
+      "note": "官方事后总结；不作为1958—1959年当时已知信息。"
+    },
+    {
+      "id": "F",
+      "title": "The Institutional Causes of China's Great Famine, 1959–1961",
+      "date": "2015",
+      "type": "research",
+      "url": "https://academic.oup.com/restud/article-abstract/82/4/1568/2607347",
+      "note": "Meng, Qian, Yared；征购制度与饥荒的经济史研究，不能单独识别某次会议的因果效应。"
+    }
+  ]
+}

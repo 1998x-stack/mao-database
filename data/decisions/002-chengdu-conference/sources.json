@@ -1,0 +1,50 @@
+[
+  {
+    "id": "C1",
+    "title": "1956年经济建设上的反冒进",
+    "date": "2006",
+    "type": "retrospective",
+    "url": "https://cpc.people.com.cn/GB/64156/64157/4512229.html",
+    "note": "既有替代政策依据；网页具体发布日期待复核。"
+  },
+  {
+    "id": "C2",
+    "title": "中国共产党大事记·1958年",
+    "date": "1958",
+    "type": "retrospective",
+    "url": "https://cpc.people.com.cn/GB/64162/64164/4416039.html",
+    "note": "主题年份1958；后期编纂资料。"
+  },
+  {
+    "id": "C3",
+    "title": "在成都会议上的讲话（一）",
+    "date": "1958-03-09",
+    "type": "primary_document",
+    "url": "https://www.marxists.org/chinese/maozedong/1968/4-012.htm",
+    "note": "网络转录版本，需对勘正式文集。"
+  },
+  {
+    "id": "C4",
+    "title": "“大跃进”前周恩来的三次检讨",
+    "date": "2020-02-14",
+    "type": "retrospective",
+    "url": "https://zhouenlai.people.com.cn/n1/2020/0214/c409117-31587219.html",
+    "note": "研究会议争论与日期差异。"
+  },
+  {
+    "id": "R",
+    "title": "关于建国以来党的若干历史问题的决议",
+    "date": "1981-06-27",
+    "type": "retrospective",
+    "url": "https://www.12371.cn/2021/11/09/ARTI1636454249781129.shtml",
+    "note": "官方事后总结；不作为1958—1959年当时已知信息。"
+  },
+  {
+    "id": "F",
+    "title": "The Institutional Causes of China's Great Famine, 1959–1961",
+    "date": "2015",
+    "type": "research",
+    "url": "https://academic.oup.com/restud/article-abstract/82/4/1568/2607347",
+    "note": "Meng, Qian, Yared；征购制度与饥荒的经济史研究，不能单独识别某次会议的因果效应。"
+  }
+]

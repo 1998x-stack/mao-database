@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "description": "历史决策案例库；研究初稿，区分当时证据、事后结果和反事实。",
+  "decisions": [
+    {
+      "id": "D-1927-001",
+      "slug": "001-hunan-investigation",
+      "title": "湖南农民运动调查与政策主张",
+      "period": {
+        "start": "1927-01-04",
+        "end": "1927-03",
+        "note": "调查于2月5日结束，报告发表于3月；座谈会节点为1月9—14日。"
+      },
+      "status": "research_draft",
+      "tags": [
+        "隐性变量发现"
+      ],
+      "path": "001-hunan-investigation/decision.json"
+    },
+    {
+      "id": "D-1958-002",
+      "slug": "002-chengdu-conference",
+      "title": "成都会议与反冒进争论",
+      "period": {
+        "start": "1958-03-08",
+        "end": "1958-03-26",
+        "note": "人民网大事记记3月8日开始，图谱及部分研究记3月9日；3月9日讲话有文本。"
+      },
+      "status": "research_draft",
+      "tags": [
+        "软硬约束分类",
+        "信息反馈审查"
+      ],
+      "path": "002-chengdu-conference/decision.json"
+    },
+    {
+      "id": "D-1959-003",
+      "slug": "003-zhengzhou-conference",
+      "title": "第二次郑州会议与人民公社纠偏",
+      "period": {
+        "start": "1959-02-27",
+        "end": "1959-03-05",
+        "note": "会议纪要与1959年大事记一致。"
+      },
+      "status": "research_draft",
+      "tags": [
+        "多层级纠错"
+      ],
+      "path": "003-zhengzhou-conference/decision.json"
+    }
+  ]
+}

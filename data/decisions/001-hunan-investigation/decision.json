@@ -1,0 +1,231 @@
+{
+  "slug": "001-hunan-investigation",
+  "id": "D-1927-001",
+  "title": "湖南农民运动调查与政策主张",
+  "period": {
+    "start": "1927-01-04",
+    "end": "1927-03",
+    "note": "调查于2月5日结束，报告发表于3月；座谈会节点为1月9—14日。"
+  },
+  "graph_refs": [
+    {
+      "id": "event:座谈会",
+      "path": "data/cleaned_graph/nodes.jsonl",
+      "line": 104,
+      "graph_date": "1927年1月9日—14日",
+      "commit": "761f0325d04093edeb610e3442fe90bea9a411d8"
+    }
+  ],
+  "decision_scope": "调查及公开政策倡议，而非全国政策的最终决定。",
+  "status": "research_draft",
+  "context": {
+    "political": "第一次国共合作与北伐正在进行，农民运动与联盟内部利益出现冲突。",
+    "economic": "租佃、债务与乡村权力关系长期影响农民生计。",
+    "social": "农会快速发展，并参与地方公共事务；冲突也随之扩大。",
+    "international": "共产国际影响中共战略，但本案例未核验具体指示及传递时间。"
+  },
+  "information_available": [
+    {
+      "text": "报告记载1月4日至2月5日走访湖南五县，召开以农民与农运人员为主的调查会。",
+      "source_ids": [
+        "H1",
+        "H2"
+      ]
+    },
+    {
+      "text": "报告估计农会会员由1926年前九个月约30—40万增至约200万，影响人口约1000万；系作者估计。",
+      "source_ids": [
+        "H1"
+      ]
+    },
+    {
+      "text": "当时已有对农运的批评，报告将支持、批评及反对运动作为相互竞争的态度。",
+      "source_ids": [
+        "H1"
+      ]
+    }
+  ],
+  "information_unknown": [
+    "没有独立随机样本或完整访谈记录。",
+    "联盟破裂的具体时间、规模与各方未来行动不可预知。",
+    "调查是否充分覆盖反对者及受冲突影响者，尚未证实。"
+  ],
+  "stakeholders": [
+    {
+      "name": "毛泽东",
+      "role": "调查者与政策倡议者",
+      "interest": "支持农民组织发展；不具有全国最终决策权"
+    },
+    {
+      "name": "中共中央",
+      "role": "政策协调与组织领导",
+      "interest": "革命发展及国共合作的维持；内部并非一致"
+    },
+    {
+      "name": "国民党军政力量",
+      "role": "掌握重要军事及行政资源",
+      "interest": "北伐、政治控制与秩序，内部立场分化"
+    },
+    {
+      "name": "农民与农会",
+      "role": "基层参与者",
+      "interest": "经济处境、地方权利与组织发展"
+    },
+    {
+      "name": "地主乡绅",
+      "role": "地方传统权力主体",
+      "interest": "土地财产及既有地位"
+    }
+  ],
+  "constraints": [
+    "中共独立政治与军事资源有限",
+    "农会发展速度和各县情况不一",
+    "联盟目标与农村利益变动存在张力",
+    "调查覆盖面有限"
+  ],
+  "core_problem": "如何认识农民运动在革命联盟中的作用及其引发的地方权力冲突？",
+  "alternatives": [
+    {
+      "id": "A",
+      "description": "限制农运以维护联盟",
+      "evidence_type": "documented",
+      "benefits": [
+        "可能缓和部分联盟内冲突"
+      ],
+      "costs": [
+        "损害农民利益及组织信任"
+      ],
+      "feasibility": "存在批评农运的意见；具体政策条文仍需核验。",
+      "source_ids": [
+        "H1"
+      ]
+    },
+    {
+      "id": "B",
+      "description": "支持农运并限制侵害行为",
+      "evidence_type": "counterfactual",
+      "benefits": [
+        "尝试兼顾参与权利与社会秩序"
+      ],
+      "costs": [
+        "地方执行和监督困难"
+      ],
+      "feasibility": "研究者重构，未确认是会议正式备选。",
+      "source_ids": []
+    },
+    {
+      "id": "C",
+      "description": "积极支持并领导农民运动",
+      "evidence_type": "documented",
+      "benefits": [
+        "扩大农民政治参与"
+      ],
+      "costs": [
+        "加剧与部分既得利益者的冲突，具体行为存在伤害风险"
+      ],
+      "feasibility": "报告明确主张；实际执行权有限。",
+      "source_ids": [
+        "H1"
+      ]
+    },
+    {
+      "id": "D",
+      "description": "暂缓公开论争并扩大调查",
+      "evidence_type": "counterfactual",
+      "benefits": [
+        "补充不同群体证据"
+      ],
+      "costs": [
+        "可能错过政策窗口"
+      ],
+      "feasibility": "研究者重构，存在时间成本。",
+      "source_ids": []
+    }
+  ],
+  "actual_decision": {
+    "description": "完成实地调查并公开发表支持农民运动的政策主张。",
+    "selected": [
+      "C"
+    ],
+    "decision_makers": [
+      "毛泽东（报告作者）"
+    ],
+    "documented_reasoning": [
+      {
+        "text": "报告强调农民组织成长及农村社会权力变动，并反对将运动整体视为负面现象。",
+        "source_ids": [
+          "H1"
+        ]
+      }
+    ]
+  },
+  "outcomes": {
+    "short_term": [
+      {
+        "text": "1927年春夏国共合作破裂；湖南马日事变中农民组织受到镇压。",
+        "source_ids": [
+          "H3"
+        ]
+      }
+    ],
+    "long_term": [
+      {
+        "text": "该报告成为后来研究中共农民运动战略的重要文献。",
+        "source_ids": [
+          "H2"
+        ]
+      }
+    ],
+    "unintended": [
+      "无法把联盟破裂归因于这一篇报告；地方冲突与受害者影响需要独立研究。"
+    ]
+  },
+  "counterfactuals": [
+    {
+      "alternative_id": "B",
+      "mechanism": "在农会参与和地方秩序之间设立可执行边界。",
+      "assumptions": [
+        "各方接受规则",
+        "有执行与监督能力"
+      ],
+      "uncertainty": "无法证明联盟因此得以维持。"
+    }
+  ],
+  "methodology": [
+    {
+      "name": "隐性变量发现",
+      "principle": "调查可能改变决策模型，而非只修正已知数据。",
+      "boundary": "一手资料不等于代表性；需主动获取反例和独立样本。"
+    }
+  ],
+  "uncertainties": [
+    "图谱的通用座谈会ID可能聚合不同事件。",
+    "未获取完整原始访谈笔记与各方同期档案。"
+  ],
+  "sources": [
+    {
+      "id": "H1",
+      "title": "湖南农民运动考察报告",
+      "date": "1927-03",
+      "type": "primary_document",
+      "url": "https://www.12371.cn/2012/08/10/ARTI1344591155352514.shtml",
+      "note": "当时报告的后期出版版本；数据为报告估计。"
+    },
+    {
+      "id": "H2",
+      "title": "《湖南农民运动考察报告》的历史作用与现实启示",
+      "date": "2017-02-22",
+      "type": "retrospective",
+      "url": "https://dangshi.people.com.cn/n1/2017/0222/c85037-29098255.html",
+      "note": "调查行程与事后评价。"
+    },
+    {
+      "id": "H3",
+      "title": "中共党史大事记简表（1919—1949）",
+      "date": "2021",
+      "type": "retrospective",
+      "url": "https://gxt.hunan.gov.cn/gxt/syzt/dsxxjy/dsydyy/dsdsj/202103/t20210329_15076528.html",
+      "note": "用于核对1927年政治变化及马日事变。"
+    }
+  ]
+}

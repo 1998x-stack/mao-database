@@ -1,0 +1,248 @@
+{
+  "slug": "003-zhengzhou-conference",
+  "id": "D-1959-003",
+  "title": "第二次郑州会议与人民公社纠偏",
+  "period": {
+    "start": "1959-02-27",
+    "end": "1959-03-05",
+    "note": "会议纪要与1959年大事记一致。"
+  },
+  "graph_refs": [
+    {
+      "id": "event:第二次郑州会议",
+      "path": "data/cleaned_graph/nodes.jsonl",
+      "line": 88,
+      "graph_date": "1959-02-27至1959-03-05",
+      "commit": "761f0325d04093edeb610e3442fe90bea9a411d8"
+    }
+  ],
+  "decision_scope": "公社内部的管理权、核算与分配调整；不等于全面改变大跃进战略。",
+  "status": "research_draft",
+  "context": {
+    "political": "1958年底已开始纠正部分公社化偏差，原发展方针仍在延续。",
+    "economic": "无偿调拨、过度平均与核算不清影响生产组织和生活保障。",
+    "social": "不同生产单位及社员之间的利益关系成为突出问题。",
+    "international": "本节点暂未核验外部因素对会议具体方案的影响。"
+  },
+  "information_available": [
+    {
+      "text": "第一次郑州会议已讨论公社化相关问题。",
+      "source_ids": [
+        "R"
+      ]
+    },
+    {
+      "text": "第二次郑州会议纪要涉及管理权下放、三级核算及分配关系。",
+      "source_ids": [
+        "Z1",
+        "Z2"
+      ]
+    },
+    {
+      "text": "当时所说队的规模大体对应原高级农业合作社，不应与后来较小生产队混淆。",
+      "source_ids": [
+        "Z2"
+      ]
+    }
+  ],
+  "information_unknown": [
+    "未获得完整地方调查原始表格及农户生活数据。",
+    "不同地区对纠偏政策的落实程度尚不明确。",
+    "此时不能把庐山会议之后的政治转折当作已知事实。"
+  ],
+  "stakeholders": [
+    {
+      "name": "毛泽东及中央政治局",
+      "role": "会议与政策调整",
+      "interest": "恢复生产积极性并维持公社基本框架"
+    },
+    {
+      "name": "地方党委",
+      "role": "政策落实与任务协调",
+      "interest": "完成上级计划及地方管理"
+    },
+    {
+      "name": "人民公社",
+      "role": "组织管理与资源调配",
+      "interest": "完成任务、协调集体经济"
+    },
+    {
+      "name": "生产队与社员",
+      "role": "直接生产与核算",
+      "interest": "资源控制、劳动收益与生活保障"
+    }
+  ],
+  "constraints": [
+    "既有公社制度及政治承诺",
+    "征购、工业建设与农业生产的资源冲突",
+    "地方统计与基层反馈可信度",
+    "分级核算的执行能力与监督机制"
+  ],
+  "core_problem": "怎样在公社框架内纠正过度集中、平均主义和无偿调拨，并恢复真实反馈？",
+  "alternatives": [
+    {
+      "id": "A",
+      "description": "维持高度集中管理",
+      "evidence_type": "documented",
+      "benefits": [
+        "集中资源调配"
+      ],
+      "costs": [
+        "既有分配和激励问题可能持续"
+      ],
+      "feasibility": "为此前制度状态，不表示会议有人正式主张继续。",
+      "source_ids": [
+        "Z1",
+        "Z2"
+      ]
+    },
+    {
+      "id": "B",
+      "description": "权力下放、分级管理和核算",
+      "evidence_type": "documented",
+      "benefits": [
+        "改善生产单位的核算和收益关系"
+      ],
+      "costs": [
+        "上级干预、旧账及较小单位的平均主义仍可能存在"
+      ],
+      "feasibility": "会议实际方向。",
+      "source_ids": [
+        "Z1",
+        "Z2"
+      ]
+    },
+    {
+      "id": "C",
+      "description": "进一步缩小基本核算单位",
+      "evidence_type": "counterfactual",
+      "benefits": [
+        "收益更接近生产者"
+      ],
+      "costs": [
+        "组织重构和监督成本"
+      ],
+      "feasibility": "研究者重构，不把后来的改革倒置到此次会议。",
+      "source_ids": []
+    },
+    {
+      "id": "D",
+      "description": "同时调整征购、工业建设和生产制度",
+      "evidence_type": "counterfactual",
+      "benefits": [
+        "缓解多个相互影响的约束"
+      ],
+      "costs": [
+        "政治协调、计划重构成本较高"
+      ],
+      "feasibility": "研究者重构；不声称当时有完整提案。",
+      "source_ids": []
+    }
+  ],
+  "actual_decision": {
+    "description": "保留公社框架，推动分级管理、三级核算及合理分配差别，纠正无偿调拨。",
+    "selected": [
+      "B"
+    ],
+    "decision_makers": [
+      "中共中央政治局扩大会议",
+      "毛泽东（纪要起草者）"
+    ],
+    "documented_reasoning": [
+      {
+        "text": "会议纪要提出分级核算和管理体制调整，以缓解过度集中与平均主义。",
+        "source_ids": [
+          "Z1",
+          "Z2"
+        ]
+      }
+    ]
+  },
+  "outcomes": {
+    "short_term": [
+      {
+        "text": "1959年春继续整顿公社，4月29日党内通信强调指标和真实报告。",
+        "source_ids": [
+          "Z2",
+          "Z3"
+        ]
+      }
+    ],
+    "long_term": [
+      {
+        "text": "庐山会议后反右倾斗争影响纠错；1961年转向国民经济调整。",
+        "source_ids": [
+          "R"
+        ]
+      }
+    ],
+    "unintended": [
+      "局部纠偏没有阻止严重经济困难和饥荒；实际地区影响仍需进一步证据。"
+    ]
+  },
+  "counterfactuals": [
+    {
+      "alternative_id": "D",
+      "mechanism": "把生产者收益、征购负担、工业投入与独立统计一并纳入调整。",
+      "assumptions": [
+        "中央维持纠错方针",
+        "基层真实报告受到保护",
+        "有紧急民生保障"
+      ],
+      "uncertainty": "不保证能阻止全部困难，也无法推断具体损失。"
+    }
+  ],
+  "methodology": [
+    {
+      "name": "多层级纠错",
+      "principle": "区分数据、政策参数、认知模型和决策制度四层纠错。",
+      "boundary": "调整文件不等于执行成功；需要验证实际结果并保护异议。"
+    }
+  ],
+  "uncertainties": [
+    "缺乏逐人会议发言及地方执行数据。",
+    "部分后续研究依赖官方事后总结，需补充独立档案。"
+  ],
+  "sources": [
+    {
+      "id": "Z1",
+      "title": "郑州会议纪要",
+      "date": "1959-03-05",
+      "type": "primary_document",
+      "url": "https://www.ssmzd.com/content/644343/83/12853254.html",
+      "note": "韶山纪念馆转载《毛泽东文集》第八卷。"
+    },
+    {
+      "id": "Z2",
+      "title": "中国共产党大事记·1959年",
+      "date": "1959",
+      "type": "retrospective",
+      "url": "https://cpc.people.com.cn/GB/64162/64164/4416041.html",
+      "note": "主题年份1959；用于核对管理体制和政策时间线。"
+    },
+    {
+      "id": "Z3",
+      "title": "史料：毛泽东1959年4月29日《党内通信》",
+      "date": "1959-04-29",
+      "type": "primary_document",
+      "url": "https://www.hswh.org.cn/wzzx/gsyz/hqpp/2014-02-10/24763.html",
+      "note": "后期网络转载与解读；原件版本需进一步核对。"
+    },
+    {
+      "id": "R",
+      "title": "关于建国以来党的若干历史问题的决议",
+      "date": "1981-06-27",
+      "type": "retrospective",
+      "url": "https://www.12371.cn/2021/11/09/ARTI1636454249781129.shtml",
+      "note": "官方事后总结；不作为1958—1959年当时已知信息。"
+    },
+    {
+      "id": "F",
+      "title": "The Institutional Causes of China's Great Famine, 1959–1961",
+      "date": "2015",
+      "type": "research",
+      "url": "https://academic.oup.com/restud/article-abstract/82/4/1568/2607347",
+      "note": "Meng, Qian, Yared；征购制度与饥荒的经济史研究，不能单独识别某次会议的因果效应。"
+    }
+  ]
+}

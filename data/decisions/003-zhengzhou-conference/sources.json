@@ -1,0 +1,42 @@
+[
+  {
+    "id": "Z1",
+    "title": "郑州会议纪要",
+    "date": "1959-03-05",
+    "type": "primary_document",
+    "url": "https://www.ssmzd.com/content/644343/83/12853254.html",
+    "note": "韶山纪念馆转载《毛泽东文集》第八卷。"
+  },
+  {
+    "id": "Z2",
+    "title": "中国共产党大事记·1959年",
+    "date": "1959",
+    "type": "retrospective",
+    "url": "https://cpc.people.com.cn/GB/64162/64164/4416041.html",
+    "note": "主题年份1959；用于核对管理体制和政策时间线。"
+  },
+  {
+    "id": "Z3",
+    "title": "史料：毛泽东1959年4月29日《党内通信》",
+    "date": "1959-04-29",
+    "type": "primary_document",
+    "url": "https://www.hswh.org.cn/wzzx/gsyz/hqpp/2014-02-10/24763.html",
+    "note": "后期网络转载与解读；原件版本需进一步核对。"
+  },
+  {
+    "id": "R",
+    "title": "关于建国以来党的若干历史问题的决议",
+    "date": "1981-06-27",
+    "type": "retrospective",
+    "url": "https://www.12371.cn/2021/11/09/ARTI1636454249781129.shtml",
+    "note": "官方事后总结；不作为1958—1959年当时已知信息。"
+  },
+  {
+    "id": "F",
+    "title": "The Institutional Causes of China's Great Famine, 1959–1961",
+    "date": "2015",
+    "type": "research",
+    "url": "https://academic.oup.com/restud/article-abstract/82/4/1568/2607347",
+    "note": "Meng, Qian, Yared；征购制度与饥荒的经济史研究，不能单独识别某次会议的因果效应。"
+  }
+]
