@@ -18,7 +18,10 @@ sdk.APIStatusError = type("APIStatusError", (Exception,), {})
 sdk.RateLimitError = type("RateLimitError", (sdk.APIStatusError,), {})
 with patch.dict(sys.modules, {"openai": sdk}):
     client = importlib.import_module("llm_client")
-    pipeline = importlib.import_module("kg_extractor")
+    spec = importlib.util.spec_from_file_location("_mao_pipeline_test", ROOT / "kg_extractor" / "kg_extractor.py")
+    pipeline = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(pipeline)
+sys.path.pop(0)
 from validation import ExtractionError, validate_result
 from graph_store import GraphStore
 
