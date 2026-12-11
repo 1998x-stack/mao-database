@@ -94,6 +94,54 @@
         "决策与执行时点分离"
       ],
       "path": "006-zunyi-conference/decision.json"
+    },
+    {
+      "id": "D-1935-007",
+      "slug": "007-northern-shaanxi-decision",
+      "title": "榜罗镇会议：陕北落脚点的重新确定",
+      "period": {
+        "start": "1935-09-27",
+        "end": "1935-09-27",
+        "note": "9月中旬俄界会议为前置决策，9月27日榜罗镇常委会议改变此前方针，10月22日吴起镇政治局会议批准。"
+      },
+      "status": "research_draft",
+      "tags": [
+        "新证据触发目标复审",
+        "决定与批准分离"
+      ],
+      "path": "007-northern-shaanxi-decision/decision.json"
+    },
+    {
+      "id": "D-1936-008",
+      "slug": "008-xian-incident",
+      "title": "西安事变：从处置分歧到和平解决",
+      "period": {
+        "start": "1936-12-12",
+        "end": "1936-12-25",
+        "note": "12月19日是中央进一步明确和平解决方针的关键节点；12月25日释放蒋介石，善后问题延续。"
+      },
+      "status": "research_draft",
+      "tags": [
+        "危机降级与目标重定义",
+        "谈判承诺与实际履约分离"
+      ],
+      "path": "008-xian-incident/decision.json"
+    },
+    {
+      "id": "D-1937-009",
+      "slug": "009-luochuan-conference",
+      "title": "洛川会议：共同抗战纲领与合作边界",
+      "period": {
+        "start": "1937-08-22",
+        "end": "1937-08-25",
+        "note": "8月13日纲领草案及此前国共谈判为前置材料；会议通过正式纲领。"
+      },
+      "status": "research_draft",
+      "tags": [
+        "共同目标与组织边界分离",
+        "多目标政策审查"
+      ],
+      "path": "009-luochuan-conference/decision.json"
     }
   ]
 }

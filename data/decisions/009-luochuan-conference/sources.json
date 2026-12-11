@@ -1,0 +1,42 @@
+[
+  {
+    "id": "L1",
+    "title": "党史百年·天天读：8月22日",
+    "date": "1937-08-22",
+    "type": "retrospective",
+    "url": "https://www.dswxyjy.org.cn/GB/434461/434469/434625/index.html",
+    "note": "中央党史和文献研究院资料，含周恩来报告概述。"
+  },
+  {
+    "id": "L2",
+    "title": "洛川会议",
+    "date": "1937-08-22",
+    "type": "retrospective",
+    "url": "https://cpc.people.com.cn/GB/33837/2534366.html",
+    "note": "会议叙述，核对合作与组织独立性主张。"
+  },
+  {
+    "id": "L3",
+    "title": "为动员一切力量争取抗战胜利而斗争",
+    "date": "1937-08-25",
+    "type": "primary_document",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19370825.htm",
+    "note": "同期宣传提纲后期选集网络转录，属中共自身政策主张。"
+  },
+  {
+    "id": "L4",
+    "title": "中国共产党大事记·1937年",
+    "date": "1937",
+    "type": "retrospective",
+    "url": "https://cpc.people.com.cn/GB/64162/64164/4415986.html",
+    "note": "后期编纂，核对会议文件、日期与后续事件。"
+  },
+  {
+    "id": "L5",
+    "title": "中国共产党抗日救国十大纲领",
+    "date": "1937-08-25",
+    "type": "primary_document",
+    "url": "https://zh.wikisource.org/zh-hans/%E4%B8%AD%E5%9B%BD%E5%85%B1%E9%BB%A8%E6%8A%97%E6%97%A5%E6%95%91%E5%9B%BD%E5%8D%81%E5%A4%A7%E7%B6%B1%E9%A0%98",
+    "note": "同期纲领网络转录，需与正式文献对勘。"
+  }
+]
