@@ -142,6 +142,53 @@
         "多目标政策审查"
       ],
       "path": "009-luochuan-conference/decision.json"
+    },
+    {
+      "id": "D-1938-010",
+      "slug": "010-on-protracted-war",
+      "title": "《论持久战》：长期判断与预测条件",
+      "period": {
+        "start": "1938-05-26",
+        "end": "1938-06-03",
+        "note": "讲演日期；聚焦公开战略判断的形成，不把讲演视为全国统一政策决定。"
+      },
+      "status": "research_draft",
+      "tags": [
+        "条件化长期预测"
+      ],
+      "path": "010-on-protracted-war/decision.json"
+    },
+    {
+      "id": "D-1941-011",
+      "slug": "011-border-region-finance",
+      "title": "陕甘宁边区财政调整与精兵简政",
+      "period": {
+        "start": "1941-11",
+        "end": "1942-12",
+        "note": "政策群节点：1941年11月参议会提案、1942年4月减征公粮及12月经济财政报告；并非一次会议作出全部决定。"
+      },
+      "status": "research_draft",
+      "tags": [
+        "多变量财政约束",
+        "计划与实绩分离"
+      ],
+      "path": "011-border-region-finance/decision.json"
+    },
+    {
+      "id": "D-1945-012",
+      "slug": "012-chongqing-negotiations",
+      "title": "重庆谈判：赴渝决定、部分共识与履约",
+      "period": {
+        "start": "1945-08-23",
+        "end": "1945-10-10",
+        "note": "8月23日政治局讨论、25日决定赴渝、26日方针说明、28日抵达、10月10日签署纪要；10月11日毛泽东返回延安。"
+      },
+      "status": "research_draft",
+      "tags": [
+        "协议与履约分层",
+        "授权与连续性审查"
+      ],
+      "path": "012-chongqing-negotiations/decision.json"
     }
   ]
 }

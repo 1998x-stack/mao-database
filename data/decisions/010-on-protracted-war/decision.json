@@ -1,0 +1,251 @@
+{
+  "slug": "010-on-protracted-war",
+  "id": "D-1938-010",
+  "title": "《论持久战》：长期判断与预测条件",
+  "period": {
+    "start": "1938-05-26",
+    "end": "1938-06-03",
+    "note": "讲演日期；聚焦公开战略判断的形成，不把讲演视为全国统一政策决定。"
+  },
+  "graph_refs": [
+    {
+      "id": "document:《论持久战》",
+      "path": "data/cleaned_graph/nodes.jsonl",
+      "line": 1942,
+      "graph_date": "1938年5月26日—6月3日",
+      "commit": "99019b1001863ebb61752eaacc963dc4a1e8f4e0"
+    },
+    {
+      "id": "event:《论持久战》讲演",
+      "path": "data/cleaned_graph/nodes.jsonl",
+      "line": 5613,
+      "graph_date": "1938-05-26——1938-06-03",
+      "commit": "99019b1001863ebb61752eaacc963dc4a1e8f4e0"
+    }
+  ],
+  "decision_scope": "研究公开文献中的历史预测、相互竞争的判断及不确定性，不重构战术、军事部署或可执行作战方案。",
+  "status": "research_draft",
+  "context": {
+    "political": "全面抗战已持续约十个月，日本侵略造成严重社会损害，中国国内存在对战争前景的不同判断。",
+    "economic": "双方工业基础、人口和经济条件存在差异；本文未获得同期可比较的完整统计。",
+    "social": "战争造成平民生命与生计损失；社会对继续抗战的前景存在忧虑与不同预期。",
+    "international": "国际支持及国际局势变化在讲演中被视为重要条件；未来各国政策并不确定。"
+  },
+  "information_available": [
+    {
+      "text": "讲演以此前约十个月的战争经验为背景，明确反对必亡与速胜两种判断。",
+      "source_ids": [
+        "P1",
+        "P2"
+      ]
+    },
+    {
+      "text": "作者比较了双方当时的强弱、国土规模、战争性质和国际支持等因素，并认为战争结果不是静态力量差距的简单外推。",
+      "source_ids": [
+        "P1"
+      ]
+    },
+    {
+      "text": "讲演承认不同前途存在竞争；其结论包含国内团结、国际支持等条件性判断。",
+      "source_ids": [
+        "P1"
+      ]
+    },
+    {
+      "text": "持久抗战并非仅由毛泽东提出；蒋百里等也讨论过相关战略思想。",
+      "source_ids": [
+        "P3"
+      ]
+    }
+  ],
+  "information_unknown": [
+    "无法知道国际援助的时间和规模、战争期限以及后来全球战争的具体发展。",
+    "讲演对各因素没有提供可重复的定量预测模型。",
+    "作者所概括的两种对立观点不能代表所有其他政治与军事人物的意见。"
+  ],
+  "stakeholders": [
+    {
+      "name": "毛泽东",
+      "role": "讲演作者",
+      "interest": "论证继续抗日及长期判断"
+    },
+    {
+      "name": "国民政府及相关研究者",
+      "role": "国家主要行政机构及政策讨论者",
+      "interest": "应对日本侵略；内部存在不同判断"
+    },
+    {
+      "name": "中国普通居民",
+      "role": "战争影响承担者",
+      "interest": "生命安全、生活保障、终止侵略"
+    },
+    {
+      "name": "国际社会",
+      "role": "外部政治经济环境",
+      "interest": "各国政策及利益并不一致"
+    }
+  ],
+  "constraints": [
+    "当前力量差距与物质条件",
+    "战争造成的人员、经济及社会损失",
+    "国际支持和未来变化不可准确预知",
+    "公开讲演不是可直接验证的预测实验"
+  ],
+  "core_problem": "在观察到当前不利条件时，如何区分对当下的描述与对长期结果的预测？",
+  "alternatives": [
+    {
+      "id": "A",
+      "description": "判断中国必然失败",
+      "evidence_type": "documented",
+      "benefits": [
+        "强调现实困难和短期风险"
+      ],
+      "costs": [
+        "忽略未来变化与其他可能性"
+      ],
+      "feasibility": "是讲演明确批驳的观点；持有者的具体意见须逐一查证。",
+      "source_ids": [
+        "P1"
+      ]
+    },
+    {
+      "id": "B",
+      "description": "判断中国可以迅速取得胜利",
+      "evidence_type": "documented",
+      "benefits": [
+        "强调已有的有利事实"
+      ],
+      "costs": [
+        "可能低估长期成本及不确定性"
+      ],
+      "feasibility": "讲演明确批驳的判断，非正式会议表决选项。",
+      "source_ids": [
+        "P1"
+      ]
+    },
+    {
+      "id": "C",
+      "description": "将战争理解为长期过程并作有条件的前景判断",
+      "evidence_type": "documented",
+      "benefits": [
+        "避免简单外推当前状态"
+      ],
+      "costs": [
+        "仍依赖未来条件，无法保证预测实现"
+      ],
+      "feasibility": "讲演实际提出的判断，不等于全国政策由作者单独决定。",
+      "source_ids": [
+        "P1",
+        "P2"
+      ]
+    },
+    {
+      "id": "D",
+      "description": "暂不作确定性结论，公开多个情景及修订条件",
+      "evidence_type": "counterfactual",
+      "benefits": [
+        "保留对不同证据的开放性"
+      ],
+      "costs": [
+        "难以满足当时明确表达政治立场的需要"
+      ],
+      "feasibility": "现代预测研究的分析性对照，不声称当时正式提出。",
+      "source_ids": []
+    }
+  ],
+  "actual_decision": {
+    "description": "在延安抗日战争研究会上发表讲演，论证抗战长期性并提出中国最终获胜的判断。",
+    "selected": [
+      "C"
+    ],
+    "decision_makers": [
+      "毛泽东（讲演作者）"
+    ],
+    "documented_reasoning": [
+      {
+        "text": "文献比较多项因素，并反驳由当时力量对比直接推出战争最终结局的判断。",
+        "source_ids": [
+          "P1"
+        ]
+      }
+    ]
+  },
+  "outcomes": {
+    "short_term": [
+      {
+        "text": "讲演形成公开文献，成为抗战时期关于长期战争前景的讨论材料。",
+        "source_ids": [
+          "P2"
+        ]
+      }
+    ],
+    "long_term": [
+      {
+        "text": "中国作为同盟国一方在1945年取得抗日战争胜利；这一结果同时与国际战争进程及多方贡献有关，不能单独归因于一篇讲演。",
+        "source_ids": [
+          "P4"
+        ]
+      }
+    ],
+    "unintended": [
+      "战争长期化伴随重大人道及经济代价；不能把胜利当作每项判断、条件及政策均获验证的证据。"
+    ]
+  },
+  "counterfactuals": [
+    {
+      "alternative_id": "D",
+      "mechanism": "在普通非暴力项目预测中，将情景假设、期限、验证指标和修订规则分别记录。",
+      "assumptions": [
+        "具备可观察指标",
+        "允许公开更正判断"
+      ],
+      "uncertainty": "此现代分析框架未必适合1938年公开政治讲演，不能推定改变历史结果。"
+    }
+  ],
+  "methodology": [
+    {
+      "name": "条件化长期预测",
+      "principle": "在一般预测任务中，明确时间尺度、可观察前提与不确定性；不把当前状态直接当作最终结果。",
+      "boundary": "预测成功不证明所有中间机制正确；不从战争史推导现实作战或对抗策略。"
+    }
+  ],
+  "uncertainties": [
+    "缺少所有相关人物的同期完整论述及原始统计。",
+    "未比较不同版本讲演文本。",
+    "未对具体预测逐项评分；不能把结果一致当作因果证明。"
+  ],
+  "sources": [
+    {
+      "id": "P1",
+      "title": "论持久战",
+      "date": "1938-05",
+      "type": "primary_document",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193805b.htm",
+      "note": "后期选集网络转录，研究历史判断与条件，不摘录军事操作内容。"
+    },
+    {
+      "id": "P2",
+      "title": "党史百年天天读·5月26日",
+      "date": "1938-05-26",
+      "type": "retrospective",
+      "url": "https://www.forestry.gov.cn/c/www/xds/152390.jhtml",
+      "note": "核对讲演时间及主要议题。"
+    },
+    {
+      "id": "P3",
+      "title": "抗战时期蒋百里的国防外交理论与实践",
+      "date": "2021-06-06",
+      "type": "research",
+      "url": "https://www.fx361.com/page/2021/0606/8411648.shtml",
+      "note": "研究持久抗战思想的多元来源；不能据此推定各人思想完全一致。"
+    },
+    {
+      "id": "P4",
+      "title": "中国共产党大事记·1945年",
+      "date": "1945",
+      "type": "retrospective",
+      "url": "https://cpc.people.com.cn/GB/64162/64164/4416000.html",
+      "note": "核对抗战结束时间及后续政治背景。"
+    }
+  ]
+}

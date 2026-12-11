@@ -1,0 +1,50 @@
+[
+  {
+    "id": "Q1",
+    "title": "中国共产党大事记·1945年",
+    "date": "1945",
+    "type": "retrospective",
+    "url": "https://cpc.people.com.cn/GB/64162/64164/4416000.html",
+    "note": "核对政治局会议与赴渝决定。"
+  },
+  {
+    "id": "Q2",
+    "title": "赴重庆谈判前在政治局会议上的讲话",
+    "date": "1945-08-26",
+    "type": "primary_document",
+    "url": "https://www.txssw.com/content/644343/83/12320419.html",
+    "note": "《毛泽东文集》第四卷，据中央档案馆讲话记录稿刊印。"
+  },
+  {
+    "id": "Q3",
+    "title": "Foreign Relations of the United States, 1945, The Far East, China, Vol. VII, document 565",
+    "date": "1945",
+    "type": "primary_document",
+    "url": "https://history.state.gov/historicaldocuments/frus1945v07/d565",
+    "note": "收录国民政府方面备忘录，属一方立场材料，不能视作美国独立验证。"
+  },
+  {
+    "id": "Q4",
+    "title": "《政府与中共代表会谈纪要》（复制件）",
+    "date": "1945-10-10",
+    "type": "retrospective",
+    "url": "https://www.chnmuseum.cn/zp/zpml/gmww/202104/t20210406_249565.shtml",
+    "note": "国家博物馆藏品说明，核对签署日期及代表。"
+  },
+  {
+    "id": "Q5",
+    "title": "双十协定（政府与中共代表会谈纪要）",
+    "date": "1945-10-10",
+    "type": "primary_document",
+    "url": "https://zh.wikisource.org/zh-hans/%E5%8F%8C%E5%8D%81%E5%8D%8F%E5%AE%9A",
+    "note": "同期协议网络转录，需对勘复制件。"
+  },
+  {
+    "id": "Q6",
+    "title": "中国共产党大事记·1945年及后续历史",
+    "date": "1945",
+    "type": "retrospective",
+    "url": "https://cpc.people.com.cn/GB/64162/64164/4416000.html",
+    "note": "用于谈判过程；1946年结果需继续补充独立档案。"
+  }
+]

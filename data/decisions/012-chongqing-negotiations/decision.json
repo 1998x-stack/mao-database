@@ -1,0 +1,306 @@
+{
+  "slug": "012-chongqing-negotiations",
+  "id": "D-1945-012",
+  "title": "重庆谈判：赴渝决定、部分共识与履约",
+  "period": {
+    "start": "1945-08-23",
+    "end": "1945-10-10",
+    "note": "8月23日政治局讨论、25日决定赴渝、26日方针说明、28日抵达、10月10日签署纪要；10月11日毛泽东返回延安。"
+  },
+  "graph_refs": [
+    {
+      "id": "event:重庆谈判",
+      "path": "data/cleaned_graph/nodes.jsonl",
+      "line": 2979,
+      "graph_date": "1945-01-24",
+      "commit": "99019b1001863ebb61752eaacc963dc4a1e8f4e0"
+    },
+    {
+      "id": "document:关于重庆谈判情况的通知",
+      "path": "data/cleaned_graph/nodes.jsonl",
+      "line": 2553,
+      "graph_date": "1945年9月13日",
+      "commit": "99019b1001863ebb61752eaacc963dc4a1e8f4e0"
+    },
+    {
+      "id": "event:双十协定签署",
+      "path": "data/cleaned_graph/nodes.jsonl",
+      "line": 1397,
+      "graph_date": "1945-10-10",
+      "commit": "99019b1001863ebb61752eaacc963dc4a1e8f4e0"
+    },
+    {
+      "id": "document:政府与中共代表会谈纪要",
+      "path": "data/cleaned_graph/nodes.jsonl",
+      "line": 8872,
+      "graph_date": "1945年10月11日",
+      "commit": "99019b1001863ebb61752eaacc963dc4a1e8f4e0"
+    },
+    {
+      "id": "document:关于重庆谈判的报告",
+      "path": "data/cleaned_graph/nodes.jsonl",
+      "line": 5075,
+      "graph_date": "1945年10月17日",
+      "commit": "99019b1001863ebb61752eaacc963dc4a1e8f4e0"
+    }
+  ],
+  "decision_scope": "中共中央赴渝决定与国共双方和平谈判的政治协议及未决议题；不涉及军事行动或现实政治说服操作。",
+  "status": "research_draft",
+  "context": {
+    "political": "日本宣布投降后，国共双方就战后国家治理、政治参与及权责安排存在分歧，蒋介石邀请毛泽东赴重庆谈判。",
+    "economic": "多年战争造成重建需求和财政民生困难；恢复和平成为重要公共议题。",
+    "social": "社会各界对和平和政治参与存在诉求，但不同群体并不具有完全一致的主张。",
+    "international": "美国参与协调，中苏友好同盟条约等构成背景。各国具体政策及未来行动存在不确定性。"
+  },
+  "information_available": [
+    {
+      "text": "8月23日政治局扩大会议讨论谈判，25日决定派毛泽东、周恩来、王若飞赴渝，26日毛泽东在讲话中讨论安全风险、妥协可能及组织安排。",
+      "source_ids": [
+        "Q1",
+        "Q2"
+      ]
+    },
+    {
+      "text": "国民政府方面的后期备忘录记载，8月22日毛泽东曾表示先派周恩来会谈；这是有史料依据的先行代表方案，但备忘录的归因反映国民政府自身立场。",
+      "source_ids": [
+        "Q3"
+      ]
+    },
+    {
+      "text": "8月25日中共中央宣言提出和平、民主、团结方针；外交环境和国内安全被纳入判断。",
+      "source_ids": [
+        "Q1",
+        "Q2"
+      ]
+    }
+  ],
+  "information_unknown": [
+    "双方最终接受哪些具体条款、是否实际履行、国内冲突是否继续，当时无法确定。",
+    "缺少所有政治局参会者和国民政府内部完整记录，不能归因私人动机。",
+    "国民政府方面备忘录是事后单方叙述，不能当作美国独立证实的事实。"
+  ],
+  "stakeholders": [
+    {
+      "name": "毛泽东、周恩来、王若飞",
+      "role": "中共谈判代表",
+      "interest": "寻求战后政治安排及和平协商"
+    },
+    {
+      "name": "蒋介石及国民政府代表",
+      "role": "邀请方与谈判参与者",
+      "interest": "国家统一及政府权责安排；具体动机须依档案"
+    },
+    {
+      "name": "刘少奇等",
+      "role": "赴渝期间中央工作负责人",
+      "interest": "维持组织日常工作与连续性"
+    },
+    {
+      "name": "赫尔利等美国方面人员",
+      "role": "外交协调相关主体",
+      "interest": "参与促成会谈；其政策背景需独立档案"
+    },
+    {
+      "name": "各党派、无党派人士及社会公众",
+      "role": "政治协商及战后政策影响主体",
+      "interest": "和平、政治参与、公共安全和民生"
+    }
+  ],
+  "constraints": [
+    "双方互信有限",
+    "代表安全与组织连续性",
+    "政治承诺及执行机制不确定",
+    "各方对国家治理和地方行政问题存在实质分歧",
+    "外部外交压力不等于履约保证"
+  ],
+  "core_problem": "在互信有限、最终协议不可预测的情况下，是否直接参与谈判，以及如何区分部分共识、尚未解决的争议和实际履约？",
+  "alternatives": [
+    {
+      "id": "A",
+      "description": "暂不亲自赴渝，先派周恩来会谈",
+      "evidence_type": "documented",
+      "benefits": [
+        "可在较低的个人暴露条件下先了解谈判可能性"
+      ],
+      "costs": [
+        "可能无法满足邀请方对直接会谈的要求"
+      ],
+      "feasibility": "国民政府备忘录记载8月22日相关电报；需对勘电文原件。",
+      "source_ids": [
+        "Q3"
+      ]
+    },
+    {
+      "id": "B",
+      "description": "接受邀请并由中共代表赴重庆直接会谈",
+      "evidence_type": "documented",
+      "benefits": [
+        "建立直接协商渠道，争取公开的和平共识"
+      ],
+      "costs": [
+        "代表安全、谈判失败与履约风险依然存在"
+      ],
+      "feasibility": "8月25日中央决定、28日抵达。",
+      "source_ids": [
+        "Q1",
+        "Q2",
+        "Q4"
+      ]
+    },
+    {
+      "id": "C",
+      "description": "继续书面交换意见，暂缓现场会谈",
+      "evidence_type": "counterfactual",
+      "benefits": [
+        "保留书面记录并减少直接会谈风险"
+      ],
+      "costs": [
+        "沟通速度及解决复杂分歧的能力可能不足"
+      ],
+      "feasibility": "分析重构；未证实为8月25日正式表决选项。",
+      "source_ids": []
+    },
+    {
+      "id": "D",
+      "description": "通过双方接受的中立程序开展多方协商和履约监督",
+      "evidence_type": "counterfactual",
+      "benefits": [
+        "有机会独立验证承诺与未决事项"
+      ],
+      "costs": [
+        "依赖各方同意及程序实际权威"
+      ],
+      "feasibility": "一般和平治理的对照，不能声称当时存在完整方案。",
+      "source_ids": []
+    }
+  ],
+  "actual_decision": {
+    "description": "中共中央决定由毛泽东等赴渝谈判，双方代表于10月10日签署《政府与中共代表会谈纪要》，就若干政治原则达成共识，同时保留多项未决问题。",
+    "selected": [
+      "B"
+    ],
+    "decision_makers": [
+      "中共中央政治局（赴渝决定）",
+      "毛泽东等中共代表",
+      "蒋介石及国民政府代表（双边会谈）"
+    ],
+    "documented_reasoning": [
+      {
+        "text": "8月26日讲话记录显示，毛泽东讨论了妥协、谈判风险与国际环境，认为会谈有可能解决部分问题。",
+        "source_ids": [
+          "Q2"
+        ]
+      },
+      {
+        "text": "会谈纪要明确区分已经一致的原则及需继续讨论的事项。",
+        "source_ids": [
+          "Q4",
+          "Q5"
+        ]
+      }
+    ]
+  },
+  "outcomes": {
+    "short_term": [
+      {
+        "text": "10月10日会谈纪要签署，约定召开政治协商会议等；涉及地方行政和军队国家化等问题仍未达成完整协议。",
+        "source_ids": [
+          "Q4",
+          "Q5",
+          "Q3"
+        ]
+      }
+    ],
+    "long_term": [
+      {
+        "text": "1946年政治协商会议召开，但此后全面内战爆发，表明1945年原则性共识没有充分转化为持续和平。",
+        "source_ids": [
+          "Q6"
+        ]
+      }
+    ],
+    "unintended": [
+      "不能将协定签署视为后续所有行动获得认可，或以此断定某一方的全部私人动机。",
+      "国共双方事后对责任归属各有叙述，需将事实、归责和评价分开。"
+    ]
+  },
+  "counterfactuals": [
+    {
+      "alternative_id": "D",
+      "mechanism": "在一般民事和平协商中，将共识、未决议题、执行主体和独立履约核验分别记录。",
+      "assumptions": [
+        "双方接受共同程序",
+        "监督机构具备实际权威",
+        "人身安全与权利受到保障"
+      ],
+      "uncertainty": "缺乏证据证明历史条件下能建立有效监督，也无法判断能否避免内战。"
+    }
+  ],
+  "methodology": [
+    {
+      "name": "协议与履约分层",
+      "principle": "在普通组织协商中明确原则共识、具体责任、未决事项、执行反馈和审查机制。",
+      "boundary": "签署文本不能代替实际履约；不从历史冲突提炼现实政治操控或军事对抗方案。"
+    },
+    {
+      "name": "授权与连续性审查",
+      "principle": "区分参与协商的授权、代表职责和正常组织事务的持续性。",
+      "boundary": "组织安排只能减少部分风险，不等同于个人安全保证。"
+    }
+  ],
+  "uncertainties": [
+    "图谱重庆谈判日期1945年1月24日早于实际谈判；待回溯抽取证据，不直接更改。",
+    "会谈纪要节点日期为10月11日，签署事件为10月10日，可能分别指公布或关联记录。",
+    "国民政府备忘录与中共党史对邀请日期、谈判起算及归责存在差异；不强制统一。"
+  ],
+  "sources": [
+    {
+      "id": "Q1",
+      "title": "中国共产党大事记·1945年",
+      "date": "1945",
+      "type": "retrospective",
+      "url": "https://cpc.people.com.cn/GB/64162/64164/4416000.html",
+      "note": "核对政治局会议与赴渝决定。"
+    },
+    {
+      "id": "Q2",
+      "title": "赴重庆谈判前在政治局会议上的讲话",
+      "date": "1945-08-26",
+      "type": "primary_document",
+      "url": "https://www.txssw.com/content/644343/83/12320419.html",
+      "note": "《毛泽东文集》第四卷，据中央档案馆讲话记录稿刊印。"
+    },
+    {
+      "id": "Q3",
+      "title": "Foreign Relations of the United States, 1945, The Far East, China, Vol. VII, document 565",
+      "date": "1945",
+      "type": "primary_document",
+      "url": "https://history.state.gov/historicaldocuments/frus1945v07/d565",
+      "note": "收录国民政府方面备忘录，属一方立场材料，不能视作美国独立验证。"
+    },
+    {
+      "id": "Q4",
+      "title": "《政府与中共代表会谈纪要》（复制件）",
+      "date": "1945-10-10",
+      "type": "retrospective",
+      "url": "https://www.chnmuseum.cn/zp/zpml/gmww/202104/t20210406_249565.shtml",
+      "note": "国家博物馆藏品说明，核对签署日期及代表。"
+    },
+    {
+      "id": "Q5",
+      "title": "双十协定（政府与中共代表会谈纪要）",
+      "date": "1945-10-10",
+      "type": "primary_document",
+      "url": "https://zh.wikisource.org/zh-hans/%E5%8F%8C%E5%8D%81%E5%8D%8F%E5%AE%9A",
+      "note": "同期协议网络转录，需对勘复制件。"
+    },
+    {
+      "id": "Q6",
+      "title": "中国共产党大事记·1945年及后续历史",
+      "date": "1945",
+      "type": "retrospective",
+      "url": "https://cpc.people.com.cn/GB/64162/64164/4416000.html",
+      "note": "用于谈判过程；1946年结果需继续补充独立档案。"
+    }
+  ]
+}
