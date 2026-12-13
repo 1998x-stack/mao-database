@@ -1,0 +1,20 @@
+{
+  "foundation_baseline": "benchmarks/foundation-baseline.json",
+  "input": "independently reconstructed compatible schema from both EPUBs; temporal values stubbed as unresolved for structural smoke test, not the upstream Evidence output",
+  "paragraphs": 29200,
+  "entry_paragraphs": 16443,
+  "candidate_queue": 16136,
+  "event": 6,
+  "participant": 12,
+  "entity": 0,
+  "identity_decision": 0,
+  "event_claim": 0,
+  "legacy_node": 0,
+  "legacy_edge": 0,
+  "raw_locator_mismatches": 0,
+  "local_repeat_sha256": "14ae3d2d89b16cb04e53167dd84bb88e0fb88cea570ffe58e3ca212a82cc0ff7",
+  "local_tests": {
+    "passed": 5,
+    "skipped": 1
+  }
+}
