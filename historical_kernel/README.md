@@ -1,0 +1,5 @@
+# HRE 0.1 — temporal guard (draft)
+This additive slice does not replace the existing parser, graph, decision data or pages. Run python -m unittest discover -s tests -p test_hre_temporal.py -v.
+Use query(ledger, locators, actor, cutoff) rather than the lower-level t0 predicate. Cutoff is the start of an ISO calendar day; same-day and overlapping intervals are excluded. Unknown record, edition or availability times fail closed. A contemporaneous source and reviewed actor-access proof are required. References are checked for existence, not semantic entailment. Reviewed flags still require independent human verification.
+Local private-corpus prototype: selected EPUB 217/217 numbered catalog targets; chronology 123/123 file paths present but NCX anchors missing; 16,136 candidate date markers. The full compiler, locator artifacts, and migration data are not included in this PR. No EPUB or full-text passages are published.
+This is a draft, not a historical validation or a release. Synthetic tests are not an independently annotated historical benchmark.
