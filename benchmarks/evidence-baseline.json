@@ -1,0 +1,21 @@
+{
+  "foundation_baseline": "benchmarks/foundation-baseline.json",
+  "temporal": {
+    "alternatives": 36,
+    "day": 14842,
+    "fuzzy": 14,
+    "list": 100,
+    "month": 309,
+    "period": 534,
+    "range": 226,
+    "season": 43,
+    "unresolved": 4,
+    "unresolved_relative": 1,
+    "year_marker": 27
+  },
+  "link_resolution": {
+    "resolved": 12536
+  },
+  "independent_anchor_mismatches": 0,
+  "local_repeated_build_sha256": "088791230d307e74e177bea94520d15cc0a6aecae40f1d73caaa99a6183dc964"
+}
