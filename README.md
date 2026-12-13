@@ -20,6 +20,15 @@
 
 Run offline regressions: `python -m unittest discover -s tests -v`.
 
+## Mao Research Lab Foundation (experimental)
+
+A local-only, version-addressed corpus importer now covers both supplied EPUBs:
+16,136 chronology candidate markers and 217 numbered works TOC nodes.
+The legacy statistics and graph below describe v1.1, not this new corpus.
+See [Foundation guide](docs/foundation.md) and
+[reproducible baseline](benchmarks/foundation-baseline.json).
+Do not upload the source EPUBs or generated full-text SQLite database.
+
 ## Overview
 
 A two-stage pipeline that transforms the 9-volume, 1893—1976 biographical chronology of Mao Zedong into structured, queryable data:

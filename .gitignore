@@ -7,3 +7,13 @@ data/mao-chronology.jsonl
 data/graph/checkpoint.json
 .DS_Store
 **/.DS_Store
+
+# Foundation corpus is private and generated locally
+*.epub
+.local/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*

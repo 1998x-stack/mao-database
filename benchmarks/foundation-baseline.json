@@ -1,0 +1,30 @@
+{
+  "chronology": {
+    "sha256": "10bf972ac43139e8d7f3716362d5a2a13733da6fcc1d587a63fc0a1471ae1fb7",
+    "archive_members": 229,
+    "spine": 159,
+    "nav": 123,
+    "numbered_works": 0,
+    "paragraphs": 22835,
+    "candidates": 16136,
+    "same_day": 5657,
+    "exact": 9186,
+    "inherited": 5656,
+    "unresolved": 1293,
+    "unresolved_relative": 1
+  },
+  "works": {
+    "sha256": "9177b1096073ead0a8f19f0406e93afa375b7bafab01fe00f87ff899f893fddc",
+    "archive_members": 232,
+    "spine": 224,
+    "nav": 222,
+    "numbered_works": 217,
+    "paragraphs": 6365,
+    "candidates": 0,
+    "same_day": 0,
+    "exact": 0,
+    "inherited": 0,
+    "unresolved": 0,
+    "unresolved_relative": 0
+  }
+}
